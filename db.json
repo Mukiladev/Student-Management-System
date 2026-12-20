@@ -1,0 +1,42 @@
+{
+  "student": [
+    {
+      "id": "1",
+      "name": "Muki",
+      "course": "python",
+      "city": "karur",
+      "age": "20"
+    },
+    {
+      "id": "2",
+      "name": "Malu",
+      "course": "python",
+      "city": "karur",
+      "age": "21"
+    },
+    {
+       "id":3,
+      "name": "maran",
+      "age": "25",
+      "course": "react",
+      "city": "chennai"
+      
+    },
+    {
+        "id":4,
+      "name": "Kumar",
+      "age": "24",
+      "course": "Python",
+      "city": "chennai"
+    },
+    {
+        "id":5,
+      "name": "Karthi",
+      "age": "24",
+      "course": "Java",
+      "city": "cbe"
+    }
+  ]
+  
+}
+
